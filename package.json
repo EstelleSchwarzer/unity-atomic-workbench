@@ -1,0 +1,26 @@
+{
+  "name": "com.atomicworkbench.editor",
+  "version": "0.1.0",
+  "displayName": "Atomic Workbench",
+  "description": "Unity 编辑器原子工作台分栏插件：支持四向十字/三向 T 字交汇点同步拖拽缩放、双击聚焦模式、右键一键轮转与调换窗口。",
+  "unity": "2021.3",
+  "documentationUrl": "https://github.com/EstelleSchwarzer/unity-atomic-workbench#readme",
+  "changelogUrl": "https://github.com/EstelleSchwarzer/unity-atomic-workbench/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/EstelleSchwarzer/unity-atomic-workbench/blob/main/LICENSE",
+  "keywords": [
+    "editor",
+    "layout",
+    "splitview",
+    "workbench",
+    "productivity",
+    "window"
+  ],
+  "author": {
+    "name": "EstelleSchwarzer",
+    "url": "https://github.com/EstelleSchwarzer"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/EstelleSchwarzer/unity-atomic-workbench.git"
+  }
+}
